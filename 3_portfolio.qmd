@@ -21,3 +21,4 @@ I have learned, applied and developed a range of structural models during my res
 
 - [From the rational choice model to utility and profit maximisation](3_portfolio/structural-models/01_foundations_of_microeconomic_analysis.html){target="_blank"}
 - [Utility-theoretic demand systems](3_portfolio/structural-models/02_utility_maximisation_and_demand_systems.html){target="_blank"}
+- [Cobb–Douglas demand system](3_portfolio/structural-models/03_cobb_douglas_demand_system.html){target="_blank"}

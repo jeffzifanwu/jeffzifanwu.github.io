@@ -4,3 +4,4 @@ _site/
 /.quarto/
 .Rhistory
 **/*.quarto_ipynb
+/docs/
